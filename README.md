@@ -172,3 +172,9 @@ Definitions and theory (data analysis, project steps, ML problem, tensors, clean
 - The data is **synthetic** (made with a fixed random seed). The patterns look real, but they are not real business results.
 - The data snapshot date is **2026-11-30**. It is used to calculate tenure and recency.
 - Ages outside 18 to 100 and incomes above ₹5,000,000 are treated as typing mistakes.
+
+## Author
+
+**Pratik Patil**
+
+GitHub: [@Pratik-Patil-AI](https://github.com/Pratik-Patil-AI)
