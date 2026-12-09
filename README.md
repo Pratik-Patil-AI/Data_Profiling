@@ -22,13 +22,10 @@ customer-churn-data-profiler/
 │   └── processed/
 │       └── customer_churn_clean.csv     # Clean data (6,000 rows, 24 columns)
 ├── images/                              # All charts used in this README
-├── reports/
-│   ├── profile_report.html              # Pandas profiling report
-│   └── Theory_Concepts.pdf              # Theory and definitions
-└── scripts/
-    ├── generate_data.py                 # Creates the dataset again (seed = 42)
-    ├── build_notebook.py                # Builds the notebook
-    └── build_theory_pdf.py              # Builds the theory PDF
+└── reports/
+    ├── profile_report.html              # Pandas profiling report
+    └── Theory_Concepts.pdf              # Theory and definitions
+
 ```
 
 ## 🗂️ Dataset
