@@ -13,7 +13,6 @@ and prepare it to predict **churn** (will a customer stop buying?).
 
 ## 📁 Project Structure
 ```
-customer-churn-data-profiler/
 ├── Data_Profiler.ipynb                  # Main notebook (Parts A to E, already run)
 ├── README.md
 ├── requirements.txt
